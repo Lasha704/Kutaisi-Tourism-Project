@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kutaisi Tourism Platform</title>
+    <link rel="stylesheet" href="Kutaisi tourism style.css">
+    
+
+    <!--======   Cantata One font   ========-->
+    <link href="https://fonts.googleapis.com/css2?family=Cantata+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--==========================================================
+    STICKY HEADER AT TOP WITH NAVIGATION BAR
+    ------------------------------------------------------------->
+    <header>
+        <img src="https://kutaisi.travel/wp-content/uploads/2025/11/cropped-Smaller-Logo-no-touch.webp" height = 80>
+        <nav>
+            <div id="explore">Explore
+            <div id="dropdown"> <hr class="explore_lines">
+                <a class="exp_options" href="#main_texts">Main</a> <hr hr class="explore_lines">
+                <a class="exp_options" href="#top_places">Top Places</a> <hr hr class="explore_lines">
+                <a class="exp_options" href="#form_and_table">User Form & Tour Schedule</a> <hr hr class="explore_lines">
+            </div>
+        </div>
+        </nav>
+    </header>
+
+
+    <!--==============================================================
+    MAIN/CENTRAL PART OF THE PAGE GOES HERE
+    ==============================================================-->
+    <main>
+        <div id="main_texts">
+        <p id="main_p1">Discover Kutaisi</p>
+        <p id="main_p2">Travel comfortably and without limits!</p>
+        </div>
+    </main>
+
+    <!--==============================================================
+    VIDEO PORTION
+    ==============================================================-->
+    <section id="video">
+        <br>
+        <p id="main_p3">Kutaisi is no ordinary city, but a city with ancient history, cultural artifacts and buildings, breathtaking canyons, 
+            delicious local food and neverending opportunities for unforgettable tours! </p>
+        <iframe width="420" height="345" src="https://www.youtube.com/embed/lbjQYLciHAE" fullscreen></iframe>
+    </section>
+
+    <!--=============================================================
+    ARTICLES THAT YOU SHOULD HOVER ON
+    ==============================================================-->
+    <section id="top_places">
+        <br>
+        <h2>Top sights to visit</h2>
+        <section id="places">
+        <article class="articles">
+            <img class="images" src="https://rts.ge/storage/LrCkUvKX38OTUZWWiL3nt6MLmL6T4Ehi6dXRb1eH.jpg"
+            height=600 width=325
+            alt="Bagrati image should be here">
+            <h3>Bagrati Cathedral</h3>
+            <div class="texts">
+            <p id="Bagrati_text">Regarded as a masterpiece in the history of medieval Georgian architecture, it sits on a hill just above Kutaisi and offers a magnificent view of the city. 
+                It was built during the reign of King Bagrat III (hence the name)</p>
+        </div>
+        </article>
+
+        <article class="articles">
+            <img class="images" src="https://storage.georgia.travel/images/prometheus-cave-gnta-m.webp" alt="Prometheus cave image should be here"
+            height="500" width="325">
+            <h3>Prometheus Cave</h3>
+            <div class="texts">
+            <p id="Prometheus_text">Prometheus Cave Natural Monument is located in Tskaltubo municipality, Imereti region. Here you'll find a million years old beautiful stalactite and stalagmite</p>
+        </div>
+    </article>
+        
+        <article class="articles">
+            <img class="images" src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Martvili_29.jpg" alt="Martvili canyon image should be here"
+            height="500" width="325">
+            <h3>Martvili Canyon</h3>
+            <div class="texts">
+            <p id="Martvili_text">Ride a boat in the turqoise river while seeing the cliffs, with a bonus: A churchkhela masterclass and a photo stop at Tskaltubo sanatorium</p>
+            </div>
+        </article>
+
+        <article class="articles">
+            <img class="images" src="https://kutaisi.travel/wp-content/uploads/2023/11/%E1%83%91%E1%83%9D%E1%83%A2%E1%83%90%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98-%E1%83%91%E1%83%90%E1%83%A6%E1%83%98-3-1.webp"
+            height="500" width="325" alt="Botanical garden image should be here">
+            <h3>Kutaisi Botanical Garden</h3>
+            <div class="texts">
+            <p id="Garden_text">Boasting more than 700 exotic plant species of subtropical trees and shrubs from various floristic regions of the world. 
+             Along with that, an equipped chapel can be found inside a giant oak tree.</p>
+            </div>
+        </article>
+
+        <article class="articles">
+            <img class="images" src="https://media-cdn.tripadvisor.com/media/photo-s/04/32/28/57/caption.jpg" 
+            height=500 width=325 alt="Sataplia image should be here">
+            <h3>Sataplia Nature Reserve</h3>
+            <div class="texts">
+            <p id="Sataplia_text">This place has preserved a prehistoric nature with wooden relics, labyrinths of karst caves and fossilized tracks of 
+                dinosaurs that lived there in the Mesozoic era, 160 mln years ago.</p>
+            </div>
+        </article>
+        </section>
+    </section>
+
+    
+    <div id="form_and_table">
+    <!--=====================================================
+    USER INFO FORM PART
+    =======================================================-->
+    <form id="user_form">
+        <p id="text1">Don't miss out! Book a tour now!</p>
+        <input class="u_input" type="text" placeholder="First Name" id="f_name"> <br>
+        <input class="u_input" type="text" placeholder="Last Name" id="l_name"> <br>
+        <input class="u_input" type="email" placeholder="Email" id="user_email"> <br>
+
+        <div class="titles"> <a id="travel_type_text">Travel type:</a> </div>
+
+        
+        <div class="labels_and_select">
+            <div class="buttons">
+            <label class="labels"><input type="radio" name="travel" value="solo">Solo</label>
+            <label class="labels"><input type="radio" name="travel" value="group">Group</label>
+            <label class="labels"><input type="radio" name="travel" value="group">Family</label>
+            </div>
+        </div>
+        <br>
+        <div class="titles"> <label id="choose" for="tour_options">Choose A Tour:</label> </div>
+        <div class="labels_and_select">
+        <select id="tour_options">
+            <option>Walking Tour Around The City</option>
+            <option>Prometheus Cave Tour</option>
+            <option>Martvili Canyon Tour</option>
+            <option>Sataplia Reserve Tour</option>
+        </select>
+        </div>
+        
+        <textarea id="special_requests" placeholder="Special requests"></textarea>
+        <br> <br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <!--==============================================================
+    THE SCHEDULE TABLE
+    ===============================================================-->
+    <section id="schedule">
+    <div class="table_container">
+    <table>
+        <tr>
+            <th class="first_column">Tour</th>
+            <th>Duration</th>
+            <th>Price</th>
+            <th>Location</th>
+        </tr>
+    <tr>
+        <td class="first_column">City Walking Tour</td>
+        <td>2 hours</td>
+        <td>20 GEL</td>
+        <td>Kutaisi Center</td>
+    </tr>
+    <tr>
+      <td class="first_column">Prometheus Cave Tour</td>
+      <td>4 hours</td>
+      <td>60 GEL</td>
+      <td>Tskaltubo</td>
+    </tr>
+    <tr>
+      <td class="first_column">Martvili Canyon Trip</td>
+      <td>6 hours</td>
+      <td>90 GEL</td>
+      <td>Martvili</td>
+    </tr>
+    <tr>
+      <td class="first_column">Gelati Monastery Tour</td>
+      <td>3 hours</td>
+      <td>35 GEL</td>
+      <td>Gelati</td>
+    </tr>
+    <tr>
+      <td class="first_column"> Sataplia Reserve Tour</td>
+      <td>2 hours</td>
+      <td>30 GEL</td>
+      <td>Tskaltubo</td>
+    </tr>
+    </table>
+    </section>
+    </div>
+</div>
+    <!--=====================================================
+    FOOTER AT THE END
+    =======================================================-->
+    <footer>
+        <hr class="footer_lines">
+        <p>Made by Lasha Saldadze</p> 
+        <hr  class="footer_lines">
+        <p>Need more info? Contact:</p>
+        <a href= "https://outlook.cloud.microsoft/mail/" target="_blank">Saldadze.lasha@kiu.edu.ge</a> 
+        <hr  class="footer_lines">
+    </footer>
+
+    <script src="Kutaisi tourism js.js"></script>
+</body>
+</html>
